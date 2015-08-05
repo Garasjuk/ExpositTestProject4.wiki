@@ -8,3 +8,4 @@ He can use a filter to make the selection of the author or publisher
 The customer can access the same functions as the user, but the buyer can place orders on the books, ostovlyaet comments and put the pros liked the book.
 
 ## Administrator
+Administrator has full access. Adds deletes and edits books, follow the comments, manage orders.
