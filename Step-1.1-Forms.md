@@ -1,7 +1,7 @@
 
 ![](https://raw.githubusercontent.com/Garasjuk/ExpositTestProject4/master/Image/Exposit%20Main%20form.png)
 
-In this project it is supposed 8 forms which are shown schematically in Figure
+### In this project it is supposed 8 forms which are shown schematically in Figure
 
 ## Main form
 The main form contains basic information about the books
